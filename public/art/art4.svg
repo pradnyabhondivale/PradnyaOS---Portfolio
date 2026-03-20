@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#0f1020" rx="8"/>
+  <rect x="1" y="1" width="398" height="298" fill="none" stroke="rgba(244,114,182,0.3)" stroke-width="1" rx="8" stroke-dasharray="8,4"/>
+  <text x="200" y="130" text-anchor="middle" font-family="monospace" font-size="40" fill="rgba(244,114,182,0.4)">🎨</text>
+  <text x="200" y="175" text-anchor="middle" font-family="monospace" font-size="13" fill="rgba(255,255,255,0.35)">artwork_4.jpg</text>
+  <text x="200" y="200" text-anchor="middle" font-family="monospace" font-size="10" fill="rgba(255,255,255,0.2)">Replace with your actual photo</text>
+  <text x="200" y="220" text-anchor="middle" font-family="monospace" font-size="10" fill="rgba(255,255,255,0.2)">public/art/art4.jpg</text>
+</svg>
